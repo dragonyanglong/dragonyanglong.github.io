@@ -2,7 +2,7 @@
 layout: default
 title: "Home"
 permalink: /
-description: "The Yang Group at Tongji University studies how local atomic structure shapes materials properties."
+description: "The Yang Group at Tongji University studies how local atomic structure shapes material properties."
 header:
   image: research/ssrf.jpg
 author_profile: false
@@ -15,7 +15,7 @@ redirect_from:
   <section class="group-hero" aria-labelledby="home-heading">
     <div class="group-hero__copy">
       <h1 id="home-heading">Materials at the<br>atomic scale</h1>
-      <p>We study how local atomic structure shapes materials properties using diffraction, electron microscopy, and computation.</p>
+      <p>We study how local atomic structure shapes materials properties using scattering, imaging, and computation.</p>
       <div class="group-hero__actions">
         <a class="group-button" href="{{ '/research/' | relative_url }}">Explore our research <span aria-hidden="true">&rarr;</span></a>
         <a class="group-link" href="{{ '/people/' | relative_url }}">Meet the group <span aria-hidden="true">&rarr;</span></a>
@@ -36,11 +36,11 @@ redirect_from:
       </article>
       <article>
         <h3><a href="{{ '/research/#materials' | relative_url }}">Functional materials</a></h3>
-        <p>We investigate how local atomic arrangements influence battery, thermoelectrics, and nanomaterials.</p>
+        <p>We investigate how local atomic arrangements influence batteries, thermoelectrics, and nanomaterials.</p>
       </article>
       <article>
         <h3><a href="{{ '/research/#computation' | relative_url }}">AI-driven modeling</a></h3>
-        <p>We use AI and data mining to improve how we model and interpret atomic structures.</p>
+        <p>We develop new AI and data-mining algorithms to revolutionize how we model and interpret atomic structures.</p>
       </article>
     </div>
   </section>
@@ -63,7 +63,7 @@ redirect_from:
     <img src="{{ '/images/people/total.jpg' | relative_url }}" width="1933" height="1278" loading="lazy" alt="Members of the Yang Group">
     <div>
       <h2 id="team-heading">The Yang Group</h2>
-      <p>Led by Prof. Long Yang at Tongji University, our group studies crystalline, non-crystalline, and nanocrystalline materials. We combine synchrotron X-ray, neutron, and electron experiments with computation.</p>
+      <p>Our group studies crystalline, non-crystalline, and nanocrystalline materials. We combine synchrotron X-ray, neutron, and electron experiments with computation.</p>
       <div class="home-team__links">
         <a class="group-link" href="{{ '/people/' | relative_url }}">Group members <span aria-hidden="true">&rarr;</span></a>
         <a class="group-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">&rarr;</span></a>
