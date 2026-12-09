@@ -39,8 +39,8 @@ redirect_from:
         <p>We investigate how local atomic arrangements influence thermoelectric, energy-storage, and nanoscale materials.</p>
       </article>
       <article>
-        <h3><a href="{{ '/research/#computation' | relative_url }}">Data-driven modeling</a></h3>
-        <p>We use machine learning and data mining to improve how we model and interpret atomic structures.</p>
+        <h3><a href="{{ '/research/#computation' | relative_url }}">AI-driven modeling</a></h3>
+        <p>We use AI and data mining to improve how we model and interpret atomic structures.</p>
       </article>
     </div>
   </section>
