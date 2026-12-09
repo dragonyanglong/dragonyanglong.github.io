@@ -36,7 +36,7 @@ redirect_from:
       </article>
       <article>
         <h3><a href="{{ '/research/#materials' | relative_url }}">Functional materials</a></h3>
-        <p>We investigate how local atomic arrangements influence thermoelectric, energy-storage, and nanoscale materials.</p>
+        <p>We investigate how local atomic arrangements influence battery, thermoelectrics, and nanomaterials.</p>
       </article>
       <article>
         <h3><a href="{{ '/research/#computation' | relative_url }}">AI-driven modeling</a></h3>
