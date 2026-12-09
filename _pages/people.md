@@ -60,7 +60,7 @@ students:
       <p>Prof. Yang has published papers in materials science and physics and contributed book chapters to Elsevier. He is an inaugural member of the Chinese Crystallographic Society’s committee on local structure and total scattering and a lead developer of <a href="https://pdfitc.org">PDFitc</a>, <a href="https://addie.ornl.gov">ADDIE</a>, and the new version of <a href="https://www.diffpy.org/products/pdfgui.html">PDFgui</a>.</p>
       <div class="profile-links">
         <a href="mailto:{{ site.author.email }}">Email</a>
-        <a href="https://mif.tongji.edu.cn/info/1378/1038.htm">Tongji profile</a>
+        <a href="https://mif.tongji.edu.cn/info/1378/1038.htm">Profile</a>
         <!-- <a href="{{ '/cv/' | relative_url }}">CV</a> -->
       </div>
     </div>
