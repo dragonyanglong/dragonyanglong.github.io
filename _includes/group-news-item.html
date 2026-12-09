@@ -1,0 +1,4 @@
+<li>
+  <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %d, %Y' }}</time>
+  <a href="{{ post.url | relative_url }}">{{ post.title | escape }} <span aria-hidden="true">&rarr;</span></a>
+</li>

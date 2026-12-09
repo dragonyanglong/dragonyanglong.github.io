@@ -8,11 +8,14 @@
 
 @media print {
   .masthead,
+  .group-header,
+  .group-skip-link,
   .toc,
   .page__share,
   .page__related,
   .ads,
-  .page__footer {
+  .page__footer,
+  .group-footer {
     display: none;
   }
 }

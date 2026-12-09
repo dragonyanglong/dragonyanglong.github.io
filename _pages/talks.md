@@ -2,7 +2,7 @@
 layout: archive
 title: "Talks and Conferences"
 permalink: /talks/
-author_profile: true
+author_profile: false
 ---
 
 - Atomic Local Structures and Pair Distribution Function, 2024 Fall Semester Harbin Institute of Technology (Shenzhen) PhD Course, Shenzhen, Guangdong, China, December 2024 (Invited Talk)

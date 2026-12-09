@@ -1,162 +1,98 @@
 ---
 layout: archive
+title: "People"
 permalink: /people/
-author_profile: true
+author_profile: false
+students:
+  - name: Changyuan Li (李昌源)
+    photo: lichangyuan.png
+    education:
+      - 2023–present · Ph.D., Tongji University
+      - 2020–2023 · M.S., NUAA
+      - 2016–2020 · B.S., Hunan University
+  - name: Yueyue Cheng (程悦悦)
+    photo: chengyueyue.jpeg
+    education:
+      - 2024–present · Ph.D., Tongji University
+      - 2020–2024 · B.S., Soochow University
+  - name: Hai Qiao (乔海)
+    photo: qiaohai.png
+    education:
+      - 2021–present · B.S., Tongji University
+  - name: Jie Zhou (周杰)
+    photo: zhoujie.png
+    education:
+      - 2021–present · B.S., Tongji University
+  - name: Haoyu Pan (潘昊宇)
+    photo: panhaoyu.jpeg
+    education:
+      - 2025–present · M.S., Tongji University
+      - 2021–2025 · B.S., Fuzhou University
+  - name: Xuyang Li (李旭阳)
+    photo: lixuyang.jpeg
+    education:
+      - 2025–present · M.S., Tongji University
+      - 2021–2025 · B.S., Fuzhou University
+  - name: Yibo Li (李怡博)
+    photo: liyibo.jpg
+    education:
+      - 2026–present · M.S., Tongji University
+      - 2022–2026 · B.S., Luoyang Institute of Science and Technology
+  - name: Jingying Hu (胡静莹)
+    photo: hujingying.jpg
+    education:
+      - 2026–present · M.S., Tongji University
+      - 2022–2026 · B.S., China University of Mining and Technology
 ---
-<image align="left" width="700" height="500" src="/images/people/total.jpg">
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
-<h1>Principal Investigator</h1>
+<figure class="group-photo">
+  <img src="{{ '/images/people/total.jpg' | relative_url }}" width="1933" height="1278" alt="Members of the Yang Group">
+</figure>
 
-<image align="left" width="150" height="200" src="/images/people/yanglong.jpeg">
-<p>
-<b>Long Yang (杨龙)</b> <br>
-Assistant Professor <br>
-School of Materials Science and Engineering <br>
-Tongji University <br>
-Office: Decai Building 330 <br>
-Email: long_yang@tongji.edu.cn <br>
-</p>
-<br>
+<section class="people-section" aria-labelledby="pi-heading">
+  <h2 id="pi-heading">Principal Investigator</h2>
+  <div class="group-pi">
+    <img src="{{ '/images/people/yanglong.jpeg' | relative_url }}" loading="lazy" alt="Long Yang">
+    <div>
+      <h3>Long Yang (杨龙)</h3>
+      <p>Assistant Professor<br>{{ site.author.bio }}</p>
+      <p>Prof. Yang received his B.S. in Optics from Fudan University in 2015 and his M.S. and Ph.D. in Materials Science and Engineering from Columbia University in 2016 and 2021 under the supervision of Prof. Simon Billinge. He was a postdoctoral researcher in Prof. Jianwei Miao’s group at UCLA before joining Tongji University as a tenure-track Assistant Professor in 2022.</p>
+      <p>Prof. Yang has published papers in materials science and physics and contributed book chapters to Elsevier. He is an inaugural member of the Chinese Crystallographic Society’s committee on local structure and total scattering and a lead developer of <a href="https://pdfitc.org">PDFitc</a>, <a href="https://addie.ornl.gov">ADDIE</a>, and the new version of <a href="https://www.diffpy.org/products/pdfgui.html">PDFgui</a>.</p>
+      <div class="profile-links">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="https://mif.tongji.edu.cn/info/1378/1038.htm">Tongji profile</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+      </div>
+    </div>
+  </div>
+</section>
 
+<section class="people-section" aria-labelledby="students-heading">
+  <h2 id="students-heading">Students</h2>
+  <ul class="people-grid">
+    {% for student in page.students %}
+      <li>
+        <img src="{{ '/images/people/' | append: student.photo | relative_url }}" loading="lazy" alt="">
+        <h3>{{ student.name }}</h3>
+        <ul>
+          {% for entry in student.education %}
+            <li>{{ entry }}</li>
+          {% endfor %}
+        </ul>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
 
-<br>
-<h1>Students</h1>
-
-<image align="left" width="150" height="200" src="/images/people/lichangyuan.png">
-<p>
-<b>Changyuan Li (李昌源)</b> <br>
-2023-Now Ph.D. Tongji University <br>
-2020-2023 M.S. NUAA <br>
-2016-2020 B.S. Hunan University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-
-<!-- <image align="left" width="150" height="200" src="/images/people/kangte.jpeg">
-<p>
-<b>Te Kang (康特)</b> <br>
-2023-Now M.S. Tongji University <br>
-2019-2023 B.S. Tongji University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br> -->
-
-<image align="left" width="150" height="200" src="/images/people/chengyueyue.jpeg">
-<p>
-<b>Yueyue Cheng (程悦悦)</b> <br>
-2024-Now Ph.D. Tongji University <br>
-2020-2024 B.S. Soochow University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/qiaohai.png">
-<p>
-<b>Hai Qiao (乔海)</b> <br>
-2021-Now B.S. Tongji University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/zhoujie.png">
-<p>
-<b>Jie Zhou (周杰)</b> <br>
-2021-Now B.S. Tongji University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/panhaoyu.jpeg">
-<p>
-<b>Haoyu Pan (潘昊宇)</b> <br>
-2025-Now M.S. Tongji University <br>
-2021-2025 B.S. Fuzhou University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/lixuyang.jpeg">
-<p>
-<b>Xuyang Li (李旭阳)</b> <br>
-2025-Now M.S. Tongji University <br>
-2021-2025 B.S. Fuzhou University <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/liyibo.jpg">
-<p>
-<b>Yibo Li (李怡博)</b> <br>
-2026-Now M.S. Tongji University <br>
-2022-2026 B.S. Luoyang Institute of Science and Technology <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-<image align="left" width="150" height="200" src="/images/people/hujingying.jpg">
-<p>
-<b>Jingying Hu (胡静莹)</b> <br>
-2026-Now M.S. Tongji University <br>
-2022-2026 B.S. China University of Mining and Technology <br>
-</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-<h1>Alumni</h1>
-- Te Kang (康特, 23 BS, 26 MS) (Engineer in Industry)
-<br>
-- Shiqi Li (李施奇, 25 BS) (MS Candidate at Tsinghua University)
-<br>
-- Ping Sun (孙萍, 25 BS) (MS Candidate at the University of Science and Technology of China)
-<br>
-- Zuke Xiao (肖祖柯, 25 BS) (MS Candidate at Tongji University)
-<br>
-- Jie Dong (董杰, 24 BS) (PhD candidate at Zhejiang University)
-<br>
-- Guanqing Chen (陈关清, 23 BS) (MS Candidate at Xiamen University)
-<br>
-<br>
+<section class="people-section" aria-labelledby="alumni-heading">
+  <h2 id="alumni-heading">Alumni</h2>
+  <ul class="group-alumni">
+    <li>Te Kang (康特, 2023 B.S., 2026 M.S.) · Engineer in industry</li>
+    <li>Shiqi Li (李施奇, 2025 B.S.) · M.S. candidate at Tsinghua University</li>
+    <li>Ping Sun (孙萍, 2025 B.S.) · M.S. candidate at the University of Science and Technology of China</li>
+    <li>Zuke Xiao (肖祖柯, 2025 B.S.) · M.S. candidate at Tongji University</li>
+    <li>Jie Dong (董杰, 2024 B.S.) · Ph.D. candidate at Zhejiang University</li>
+    <li>Guanqing Chen (陈关清, 2023 B.S.) · M.S. candidate at Xiamen University</li>
+  </ul>
+  <a class="group-link" href="{{ '/#join' | relative_url }}">Join the group <span aria-hidden="true">&rarr;</span></a>
+</section>

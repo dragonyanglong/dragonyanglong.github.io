@@ -1,6 +1,9 @@
 # main links links
 # if add new page. refer to commit MNT: add research page 0ebde07ff0522140e00e55f35171ccea6383dc93
 main:
+  - title: "Home"
+    url: /
+
   - title: "Research"
     url: /research/
 
