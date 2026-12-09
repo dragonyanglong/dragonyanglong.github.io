@@ -61,7 +61,7 @@ students:
       <div class="profile-links">
         <a href="mailto:{{ site.author.email }}">Email</a>
         <a href="https://mif.tongji.edu.cn/info/1378/1038.htm">Tongji profile</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <!-- <a href="{{ '/cv/' | relative_url }}">CV</a> -->
       </div>
     </div>
   </div>
