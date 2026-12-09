@@ -259,13 +259,38 @@ a {
   }
 }
 
-.group-hero__figure {
+.facility-carousel {
+  --facility-page-width: 30px;
   position: relative;
-  display: block;
   min-width: 0;
   min-height: 100%;
+}
+
+.facility-carousel__track {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline-offset: -4px;
+    outline-color: white;
+  }
+}
+
+.facility-carousel__slide {
+  position: relative;
+  flex: 0 0 100%;
+  min-width: 0;
   margin: 0;
-  overflow: hidden;
+  scroll-snap-align: start;
 
   img {
     position: absolute;
@@ -273,19 +298,67 @@ a {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 54% 53%;
   }
 
   figcaption {
     position: absolute;
+    left: 0;
     right: 0;
     bottom: 0;
     margin: 0;
-    padding: 7px 15px;
-    background: rgba(19, 49, 58, 0.93);
+    min-height: 42px;
+    padding: 12px 15px;
+    background: rgba(19, 49, 58, 0.87);
     color: white;
     font: 500 12px/1.45 var(--body-font);
   }
+}
+
+#facility-ssrf img {
+  object-position: 54% 53%;
+}
+
+.facility-carousel__pagination:not([hidden]) {
+  position: absolute;
+  right: 10px;
+  bottom: 3px;
+  z-index: 1;
+  display: flex;
+
+  button {
+    display: grid;
+    width: var(--facility-page-width);
+    height: 36px;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+
+    &::before {
+      width: 13px;
+      height: 13px;
+      border: 2px solid white;
+      content: "";
+    }
+
+    &[aria-current="true"]::before {
+      background: white;
+    }
+
+    &:hover:not([aria-current="true"])::before {
+      background: rgba(255, 255, 255, 0.35);
+    }
+
+    &:focus-visible {
+      outline-color: white;
+      outline-offset: -2px;
+    }
+  }
+}
+
+.facility-carousel__pagination:not([hidden]) + .facility-carousel__track figcaption {
+  padding-right: calc(var(--facility-count) * var(--facility-page-width) + 22px);
 }
 
 .group-hero__actions,
@@ -749,13 +822,13 @@ a {
     }
   }
 
-  .group-hero__figure {
+  .facility-carousel {
     min-height: 0;
     aspect-ratio: 1.65;
+  }
 
-    figcaption {
-      font-size: 11px;
-    }
+  .facility-carousel__pagination:not([hidden]) + .facility-carousel__track figcaption {
+    padding: 8px 13px 36px;
   }
 
   .research-topics {

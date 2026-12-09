@@ -1,0 +1,20 @@
+{% assign facilities = site.data.research_facilities %}
+<div class="facility-carousel" role="region" aria-roledescription="carousel" aria-label="Research facilities" style="--facility-count: {{ facilities.size }}">
+  <div class="facility-carousel__pagination" role="group" aria-label="Choose a facility" hidden>
+    {% for facility in facilities %}
+      <button type="button" aria-controls="facility-{{ facility.id }}" aria-label="Show {{ facility.name | escape }}" title="{{ facility.name | escape }}"{% if forloop.first %} aria-current="true"{% endif %}></button>
+    {% endfor %}
+  </div>
+  <div class="facility-carousel__track" id="facility-slides" tabindex="0" aria-label="Facility photos">
+    {% for facility in facilities %}
+      <figure class="facility-carousel__slide" id="facility-{{ facility.id }}">
+        <img src="{{ '/images/research/' | append: facility.id | append: '.jpg' | relative_url }}"
+          width="{{ facility.width }}" height="{{ facility.height }}"
+          {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}
+          alt="{{ facility.alt | escape }}">
+        <figcaption>{{ facility.name | escape }}</figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+</div>
+<script type="module" src="{{ '/assets/js/facility-carousel.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

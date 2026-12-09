@@ -1,0 +1,41 @@
+- id: ssrf
+  name: Shanghai Synchrotron Radiation Facility
+  alt: Aerial view of the circular synchrotron building beside a pond
+  width: 2710
+  height: 1544
+
+- id: aps
+  name: Advanced Photon Source
+  alt: Aerial view of the storage ring and surrounding campus
+  width: 1400
+  height: 833
+
+- id: csns
+  name: China Spallation Neutron Source
+  alt: Neutron source campus set against a wooded hillside
+  width: 1198
+  height: 607
+
+- id: heps
+  name: High Energy Photon Source
+  alt: Nighttime view of the illuminated facility in Huairou
+  width: 800
+  height: 452
+
+- id: nslsii
+  name: National Synchrotron Light Source II
+  alt: White storage ring seen from above
+  width: 720
+  height: 310
+
+- id: sns
+  name: Spallation Neutron Source
+  alt: Neutron source campus surrounded by forest
+  width: 800
+  height: 450
+
+- id: spring8
+  name: SPring-8
+  alt: Aerial view of the synchrotron ring around a wooded hill
+  width: 800
+  height: 450

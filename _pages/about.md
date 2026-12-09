@@ -21,10 +21,7 @@ redirect_from:
         <a class="group-link" href="{{ '/people/' | relative_url }}">Meet the group <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <figure class="group-hero__figure">
-      <img src="{{ '/images/research/ssrf.jpg' | relative_url }}" width="2710" height="1544" fetchpriority="high" alt="Aerial view of the Shanghai Synchrotron Radiation Facility">
-      <figcaption>Shanghai Synchrotron Radiation Facility</figcaption>
-    </figure>
+    {% include facility-carousel.html %}
   </section>
 
   <section class="site-container home-section" aria-labelledby="research-heading">
