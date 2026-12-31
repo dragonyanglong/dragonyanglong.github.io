@@ -7,6 +7,26 @@ author_profile: false
 
 You may also find the full list at <a href="https://scholar.google.com/citations?user=H2mOKp8AAAAJ" target="_blank">Google Scholar</a>.
 
+-	Jiawei Zhao, Yiming Dai, Qiming Zhao, Suntongxing Wang, **Long Yang**, Yihong Liu, Zeyang Wei, Jiabao Wei, Yimeng Huang, and Renyuan Zhang. Upcycling of Spent LiMn2O4 into High‐Capacity Phosphate‐Stabilized Disordered Rocksalt Cathodes, Small, e77164, December 2026. https://doi.org/10.1002/smll.77164. [pdf](/files/papers/10.1002:smll.77164.pdf)
+
+-	Ziyue Liu, Changyuan Li, Qingyu Bai, Linjie Wu, **Long Yang**, Zhiwei Chen, Jun Luo, and Yanzhong Pei. Porosification of CsAg2I3 Enables Air‐Like Thermal Insulation, Small, e76962, December 2026. https://doi.org/10.1002/smll.76962. [pdf](/files/papers/10.1002:smll.76962.pdf)
+
+-	Kang Wu\#, Changyuan Li\#, Zhigang Zhang, Ping Miao, Junrong Zhang, Fangwei Wang, Jinkui Zhao, Pengfei Liu\*, **Long Yang**\*, and Enyue Zhao\*. Localized Cationic Clustering as an Atomic-Scale Descriptor for Understanding and Mitigating High-Voltage Instability in Ni-Rich Layered Oxide Cathodes, Energy Storage Mater., 92:105604, November 2026. https://doi.org/10.1016/j.ensm.2026.105604. (Co-corresponding author). [pdf](/files/papers/10.1016:j.ensm.2026.105604.pdf)
+
+-	Yueyue Cheng, **Long Yang**\*, Zhiwei Chen, Wen Li\*, Jun Luo, and Yanzhong Pei. Determining Elastic and Acoustic Properties of Solids from Total Scattering, Newton, 2:100674, September 2026. https://doi.org/10.1016/j.newton.2026.100674. (Co-corresponding author). [pdf](/files/papers/10.1016:j.newton.2026.100674.pdf)
+
+-	Ziyue Liu, Changyuan Li, Qingyu Bai, Linjie Wu, **Long Yang**, Jun Luo, Zhiwei Chen, Yanzhong Pei. Silver Disorder Enables Thermal Insulation in Both Crystalline and Amorphous Ag26I18W4O16, Sci. CHINA Mater., August 2026. https://doi.org/10.1007/s40843-026-4494-9. [pdf](/files/papers/10.1007:s40843-026-4494-9.pdf)
+
+-	Qingyu Bai\#, **Long Yang**\#, Zhiwei Chen\*, Changyuan Li, Ruihuan Cheng, Mingfang Shu, Jinfeng Zhu, Ziyue Liu, Yuyan Yang, Jiong Yang, Jie Ren, David Voneshen, Shinichiro Asai, Takatsugu Masuda, Suchismita Sarker, Yifei Zhang, Jiangbin Wu, Ping-Heng Tan, Yue Chen, Jie Ma\*, and Yanzhong Pei\*. Vorticity-Induced Short-Range Ordering for Heat Insulation in Anisotropically Bonded CsAg2I3, Nat. Commun., 17:10344, August 2026. https://doi.org/10.1038/s41467-026-76794-9. (Co-first author). [pdf](/files/papers/10.1038:s41467-026-76794-9.pdf)
+
+-	Yiyuan Tao, Xingyu Zheng, Shi Huang, Ershuai Liu, Yangjian Lin, Qike Jiang, **Long Yang**, Walter S. Drisdell, Tianding Xu, and Yao Yang. Multi-Modal Characterization of Nitrate Reduction Nano-Catalysts with Periodic Strain Distribution, Nat. Commun., 17(1):3778, March 2026. https://doi.org/10.1038/s41467-026-70447-7. [pdf](/files/papers/10.1038:s41467-026-70447-7.pdf)
+
+-	Xinjue Zhang, Te Kang, Heng Liu, Changyuan Li, Huanhuan Niu, Chenlong Gao, Menghao Yang, **Long Yang**\*, Guozhong Cao\*, and Chaofeng Liu\*. Visualizing Ion Transport Pathways to Unveil the Origins of Fast Ion Conduction in Copper-Ion Solid Electrolyte for All-Solid-State Batteries, Small Methods, e02312, February 2026. https://doi.org/10.1002/smtd.202502312. (Co-corresponding author). [pdf](/files/papers/10.1002:smtd.202502312.pdf)
+
+-	Jiajia Lu, Sheng Zhou, **Long Yang**, Yue Xi, Yuwei Li, Kun Zhang, Nan Lu, and Jianjun Yang. Reticulocalbin-2–Programmed Macrophage Exosomes Restore Immuno-Osteogenic Coupling to Promote Calvarial Bone Regeneration, Adv. Funct. Mater., e76804, 2026. https://doi.org/10.1002/adfm.76804. [pdf](/files/papers/10.1002:adfm.76804.pdf)
+
+-	Yuwei Zhao, Wujie Dong, Shiyu Zhang, Xuyang Li, Kehong Wang, Minghui Yu, Zhuoran Lv, Song Liang, Meibing Chen, Yan Zhang, Sixiao Guo, **Long Yang**, and Fuqiang Huang. Partial Atomic Disordered Ti2Nb10O29-x Induced by Joule Thermal Shock for Superior Lithium-Ion Storage, Adv. Mater., 38(39):e73607, 2026. https://doi.org/10.1002/adma.73607. [pdf](/files/papers/10.1002:adma.73607.pdf)
+
 -	Te Kang, Changyuan Li, Xinjue Zhang, Yuiga Nakamura, Jo-chi Tseng, Taishun Manjo, Chaofeng Liu, and **Long Yang**\*. Local symmetry breaking induced superionic conductivity in argyrodites, J. Am. Chem. Soc., 148(6):6158-6166, January 2026. https://doi.org/10.1021/jacs.5c17193. [Selected as Journal Cover](https://pubs.acs.org/toc/jacsat/148/6). (Corresponding author). [pdf](/files/papers/10.1021:jacs.5c17193.pdf)
 
 - Changyuan Li, Di Zhang, Xiaoyu Zhang, Hongyao Zhang, Jiang Cheng, Zhiwei Chen, He Lin, Xiang Meng\*, Wen Li\*, and **Long Yang**\*. Nanoscale local symmetry optimization induced low lattice thermal conductivity in I‐V‐VI2 compounds, Advanced Functional Materials, e74755, March 2026. https://doi.org/10.1002/adfm.74755. (Corresponding author). [pdf](/files/papers/10.1002:adfm.74755.pdf)
@@ -45,9 +65,9 @@ You may also find the full list at <a href="https://scholar.google.com/citations
 
 -   Di Zhang, Min Liu, Tao Jin, **Long Yang**\*, Wen Li\*, and Yanzhong Pei\*, (AgSbTe2)1-x(Bi2Te3)x-based thermoelectric device for low-grade heat recovery, Materials Today Physics, 52:101692, March 2025. https://doi.org/10.1016/j.mtphys.2025.101692. (Co-corresponding author). [pdf](/files/papers/10.1016:j.mtphys.2025.101692.pdf)
 
--	Heng Liu\#, **Long Yang**\#, Ting Shen, Changyuan Li, Te Kang, Huanhuan Niu, Wei-Hsiang Huang, Chun-Chi Chang, Menghao Yang, Guozhong Cao, and Chaofeng Liu, Distorting local structures to modulate ligand fields in vanadium oxide for high-performance aqueous zinc-ion batteries, ACS Nano, 19(9):9132–9143, March 2025. https://doi.org/10.1021/acsnano.4c18250. (Co-first author). [pdf](files/papers/10.1021:acsnano.4c18250.pdf)
+-	Heng Liu\#, **Long Yang**\#, Ting Shen, Changyuan Li, Te Kang, Huanhuan Niu, Wei-Hsiang Huang, Chun-Chi Chang, Menghao Yang, Guozhong Cao, and Chaofeng Liu, Distorting local structures to modulate ligand fields in vanadium oxide for high-performance aqueous zinc-ion batteries, ACS Nano, 19(9):9132–9143, March 2025. https://doi.org/10.1021/acsnano.4c18250. (Co-first author). [pdf](/files/papers/10.1021:acsnano.4c18250.pdf)
 
--	Shanshan Hu, Min Liu, **Long Yang**, Zhiwei Chen, Jun Luo, Wen Li, Yanzhong Pei, Effective diffusion barrier layer enables a robust CdSb-based thermoelectric single-leg device, Journal of Power Sources, 630:236102, February 2025. https://doi.org/10.1016/j.jpowsour.2024.236102. [pdf](files/papers/10.1016:j.jpowsour.2024.236102.pdf)
+-	Shanshan Hu, Min Liu, **Long Yang**, Zhiwei Chen, Jun Luo, Wen Li, Yanzhong Pei, Effective diffusion barrier layer enables a robust CdSb-based thermoelectric single-leg device, Journal of Power Sources, 630:236102, February 2025. https://doi.org/10.1016/j.jpowsour.2024.236102. [pdf](/files/papers/10.1016:j.jpowsour.2024.236102.pdf)
 
 -	Hyderkhan Renuka, Morgan Chen, Shwetha Sunil Kumar, **Long Yang**, Michael T. Lanagan, Sanjit Ghose, and B. Reeja-Jayan. Energy-efficient synthesis of Ti3C2Tx MXene for electromagnetic shielding, Materials Science in Semiconductor Processing, 185:108966, January 2025. https://doi.org/10.1016/j.mssp.2024.108966. [pdf](/files/papers/10.1016:j.mssp.2024.108966.pdf)
 
